@@ -1,0 +1,1 @@
+See an example of a tool that has successfully done it: http://atgc.lirmm.fr/lordec/
