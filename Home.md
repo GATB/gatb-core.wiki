@@ -30,7 +30,9 @@ The GATB-CORE library is intended to be used by developers having skills in c++ 
 
 ## Documentation
 
-Please refer to the navigation bar located on the right side of this page to start your discovery of the library.
+Start your discovery of the library with:
+* [GATB-Core Tutorial](https://github.com/GATB/gatb-core/wiki/GATB-Core-Online-Tutorial)
+* [GATB-Core API documentation](https://github.com/GATB/gatb-core/wiki/GATB-Core-API-and-documentation)
 
 ## Contact GATB-Core Devel Team
 
