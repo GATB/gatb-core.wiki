@@ -1,4 +1,4 @@
-#Welcome to the GATB-Core wiki
+# Welcome to the GATB-Core wiki
 
 You can use the GATB-Core library to develop new NGS data analysis softwares.
 
