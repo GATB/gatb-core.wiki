@@ -8,7 +8,7 @@ GATB-Core comes with a full documentation targetting the c++ classes and methods
 ## Learning GATB-Core coding samples
 * [Bank snippets](http://gatb-core.gforge.inria.fr/doc/api/snippets_bank.html): reading and writing Fasta/FastQ files, plain text or compressed
 * [Kmer snippets](http://gatb-core.gforge.inria.fr/doc/api/snippets_kmer.html): handling k-mer models
-* [De Bruijn graph snippets(http://gatb-core.gforge.inria.fr/doc/api/snippets_graph.html): handling De Bruijn graphs
+* [De Bruijn graph snippets](http://gatb-core.gforge.inria.fr/doc/api/snippets_graph.html): handling De Bruijn graphs
 * [Iterators snippets](http://gatb-core.gforge.inria.fr/doc/api/snippets_iterators.html): playing with sequences, kmers, etc.
 * [Multithreading snippets](http://gatb-core.gforge.inria.fr/doc/api/snippets_multithread.html): making high-performance code
 * [Storage snippets](http://gatb-core.gforge.inria.fr/doc/api/snippets_storage.html): storing your data easily using HDF5 format
@@ -22,4 +22,4 @@ To use these code snippets on your computer, you'll have to [install and compile
 
 ## Details of the API
 
-* [List of classes](http://gatb-core.gforge.inria.fr/doc/api/annotated.html)List of classes
+* [List of classes](http://gatb-core.gforge.inria.fr/doc/api/annotated.html)
