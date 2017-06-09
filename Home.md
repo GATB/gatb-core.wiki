@@ -6,7 +6,7 @@ GATB-Core natively provides the following high-performance and memory-efficient 
 
 **Reads handling:**	
 
-* FASTA/FASTQ parsing and writing (plain text and gzipped are supported)
+* FASTA/FASTQ parsing and writing (plain text and gzipped files are supported)
 * Parallel iteration of sequences
 
 **K-mer:**
