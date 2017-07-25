@@ -18,6 +18,8 @@ To compress raw DNA sequence files using lossy mode (only applies on Fastq files
 
 As soon as Leon has finished to compress your data file, you'll see a '.h5' file next to your DNA sequence file: this is the Leon compressed file.
 
+Please, refer to [Leon user manual](https://github.com/GATB/leon#manual) for more information on how to use this tool.
+
 # How to read Leon compressed files in a c++ code?
 
 You can programmatically open and read the content (i.e. sequences) of a Leon '.h5' file in a very straightforward way as follows:
