@@ -16,15 +16,15 @@ To compress raw DNA sequence files using lossy mode (only applies on Fastq files
 
     leon -c -file <your-file>
 
-As soon as Leon has finished to compress your data file, you'll see a '.h5' file next to your DNA sequence file: this is the Leon compressed file.
+As soon as Leon has finished to compress your data file, you'll see a '.leon' file next to your DNA sequence file: this is the Leon compressed file.
 
 Please, refer to [Leon user manual](https://github.com/GATB/leon#manual) for more information on how to use this tool.
 
 # How to read Leon compressed files in a c++ code?
 
-You can programmatically open and read the content (i.e. sequences) of a Leon '.h5' file in a very straightforward way as follows:
+You can programmatically open and read the content (i.e. sequences) of a Leon '.leon' file in a very straightforward way as follows:
 
-    IBank* leonBank = Bank::open ("/path/to/leon-file.h5");
+    IBank* leonBank = Bank::open ("/path/to/sequence-file.leon");
 
 Quite simple isn't it? Then, you use the reference to IBank ('leonBank' variable) as you would do for any other kind of sequence banks (Fasta and Fastq). For instance, here is how to iterate over sequences:
 
@@ -60,3 +60,7 @@ Instead of using Leon through its command-line tool, you can also use it program
     Leon().run(leon_args.size(), &leon_args[0]);
 
 To review various ways of using Leon programmatically, please refer to [TestLeon.cpp](https://github.com/GATB/gatb-core/blob/master/gatb-core/test/unit/src/bank/TestLeon.cpp) source code file.
+
+# What is the format of a .leon file?
+
+Leon actually stores all the compressed data (nucleotides and quality) using HDF5 standard. This means you can use GATB-Core tool 'gatb-h5dump' to get information about the content of such a '.leon' file.
