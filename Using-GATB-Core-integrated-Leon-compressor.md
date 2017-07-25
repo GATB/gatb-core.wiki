@@ -24,7 +24,17 @@ You can programmatically open and read the content (i.e. sequences) of a Leon '.
 
     IBank* leonBank = Bank::open ("/path/to/leon-file.h5");
 
-Quite simple isn't it? Then, you use the reference to IBank ('leonBank' variable) as you would do for any other kind of sequence banks (Fasta and Fastq).
+Quite simple isn't it? Then, you use the reference to IBank ('leonBank' variable) as you would do for any other kind of sequence banks (Fasta and Fastq). For instance, here is how to iterate over sequences:
+
+    Iterator<Sequence>* itLeon = leonBank->iterator();
+    itLeon = leonBank->iterator();
+    LOCAL(itLeon);
+    for (itLeon->first(); !itLeon->isDone(); itLeon->next()){
+        Sequence& seq = itLeon->item();
+        //to get sequence definition line, use: seq.getComment()
+        //to get sequence itself (nucleotides), use: seq.toString()
+        //to get sequence quality (Fastq only), use: seq.getQuality()
+    }
 
 # How to call Leon compressor in a c++ code?
 
