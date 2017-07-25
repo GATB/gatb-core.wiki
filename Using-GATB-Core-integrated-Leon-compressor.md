@@ -49,7 +49,7 @@ Instead of using Leon through its command-line tool, you can also use it program
         "-lossless", // <-- LOSSLESS
         "-verbose","0",
         "-kmer-size", "31",
-        "-abundance", "1"
+        "-abundance", "4"
     };
     for(std::vector<std::string>::iterator loop = data.begin(); loop != data.end(); ++loop){
         leon_args.push_back(&(*loop)[0]);
