@@ -18,10 +18,33 @@ To compress raw DNA sequence files using lossy mode (only applies on Fastq files
 
 As soon as Leon has finished to compress your data file, you'll see a '.h5' file next to your DNA sequence file: this is the Leon compressed file.
 
-# How to read Leon compressed files?
+# How to read Leon compressed files in a c++ code?
 
 You can programmatically open and read the content (i.e. sequences) of a Leon '.h5' file in a very straightforward way as follows:
 
     IBank* leonBank = Bank::open ("/path/to/leon-file.h5");
 
-Quite simple isn't it? Then, you use the reference to IBank ('leonBank' variable) as you would do for any other kind of sequence banks (Fasta and fastq).
+Quite simple isn't it? Then, you use the reference to IBank ('leonBank' variable) as you would do for any other kind of sequence banks (Fasta and Fastq).
+
+# How to call Leon compressor in a c++ code?
+
+Instead of using Leon through its command-line tool, you can also use it programmatically as follows:
+
+    // we prepare the Leon command-line
+    std::vector<char*>       leon_args;
+    std::vector<std::string> data = {
+        "-",
+        "-c",
+        "-file", fastqFile,
+        "-lossless", // <-- LOSSLESS
+        "-verbose","0",
+        "-kmer-size", "31",
+        "-abundance", "1"
+    };
+    for(std::vector<std::string>::iterator loop = data.begin(); loop != data.end(); ++loop){
+        leon_args.push_back(&(*loop)[0]);
+    }
+    // we start Leon compressor
+    Leon().run(leon_args.size(), &leon_args[0]);
+
+To review various ways of using Leon programmatically, please refer to [TestLeon.cpp](https://github.com/GATB/gatb-core/blob/master/gatb-core/test/unit/src/bank/TestLeon.cpp) source code file.
